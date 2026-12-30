@@ -1,2 +1,32 @@
 # -codealpha_tasks-
-Student Performance Analysis using Python, Pandas, Matplotlib, and Seaborn. An exploratory data analysis project that examines student academic performance, study hours, attendance, subject scores, and other factors to uncover meaningful insights through statistical analysis and data visualization. Completed as part of my CodeAlpha Internship.
+
+# 📊 Student Performance Analysis Using Python
+
+## Project Overview
+A Data Analytics project focused on exploring and analyzing student academic performance using Python. The project uses data analysis and visualization techniques to identify patterns and meaningful insights.
+
+Completed as part of my **Data Analytics Internship at CodeAlpha**.
+
+## 🛠️ Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Google Colab
+
+## 📈 Key Activities
+- Data cleaning and preprocessing
+- Exploratory Data Analysis (EDA)
+- Student performance analysis
+- Data visualization
+- Identifying trends and relationships
+
+## 🎯 Learning Outcomes
+Gained practical experience in Python programming, data manipulation, exploratory data analysis, and data visualization.
+
+## Internship
+**Organization:** CodeAlpha  
+**Domain:** Data Analytics
+
+⭐ Turning data into meaningful insights!
